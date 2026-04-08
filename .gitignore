@@ -79,8 +79,8 @@ Thumbs.db
 
 yolov8n.pt
 
-# Machine Learning Models and Weights
-# *.pt
-# *.pth
-# *.h5
-# *.pb
+Machine Learning Models and Weights
+*.pt
+*.pth
+*.h5
+*.pb
